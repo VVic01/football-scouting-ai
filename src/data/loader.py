@@ -51,7 +51,6 @@ def equipe_match(id):
         f"{nom_ext} (Extérieur)": joueurs_ext
     })  
 
-#print(equipe_match(3895052))
 
 def compo_match(id):
     df_event = ouvrir_matchs(id)[0]
@@ -76,18 +75,3 @@ def compo_match(id):
     print("-" * 40)
     print(f"{nom_ext} : système {tactique_ext}")
     print(titulaires_ext)
-
-
-# 1. Récupérer les journées contre Dortmund
-semaines_dortmund = journees_club("Dortmund")
-print("Journées contre Dortmund :", semaines_dortmund)
-# Résultat : [13, 30]
-
-# 2. Prendre la première journée (ex: 13) et ouvrir le match
-premiere_journee = semaines_dortmund[0]
-id_match = chercher_journee(premiere_journee)["match_id"].iloc[0]
-
-events, lineups = ouvrir_matchs(id_match)
-print(f"Match de la journée {premiere_journee} ouvert (ID : {id_match})")
-
-print(compo_match(id_match))
