@@ -51,3 +51,6 @@ football-scouting-ai/
     └── viz/
         ├── match_viz.py        # Pass networks, shot maps, pressing maps
         └── player_card.py      # Fiches individuelles et pizza charts comparatifs
+
+
+<img width="1812" height="760" alt="image" src="https://github.com/user-attachments/assets/483d3a10-1a29-454e-92d6-e12f58ee5ae7" />
