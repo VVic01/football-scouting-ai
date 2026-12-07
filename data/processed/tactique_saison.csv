@@ -1,0 +1,497 @@
+index,period,minute,second,equipe,action,formation,joueur_sortant,joueur_entrant,match_id,journee
+1,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895052,1
+2,1,0,0,RB Leipzig,Starting XI,442.0,,,3895052,1
+2587,2,61,29,RB Leipzig,Substitution,,Xavi Simons,Kevin Kampl,3895052,1
+2588,2,61,29,RB Leipzig,Substitution,,Nicolas Seiwald,Junior Castello Lukeba,3895052,1
+2589,2,61,45,RB Leipzig,Substitution,,Timo Werner,Yussuf Yurary Poulsen,3895052,1
+2590,2,61,46,RB Leipzig,Tactical Shift,3421.0,,,3895052,1
+2851,2,74,34,Bayer Leverkusen,Substitution,,Florian Wirtz,Robert Andrich,3895052,1
+2852,2,74,36,Bayer Leverkusen,Tactical Shift,352.0,,,3895052,1
+2853,2,74,43,RB Leipzig,Substitution,,Ikoma Loïs Openda,Emil Peter Forsberg,3895052,1
+2854,2,74,43,RB Leipzig,Tactical Shift,3421.0,,,3895052,1
+2942,2,77,25,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Arthur Augusto de Matos Soares,3895052,1
+3224,2,83,2,RB Leipzig,Substitution,,Xaver Schlager,Fabio Carvalho,3895052,1
+3458,2,88,17,Bayer Leverkusen,Substitution,,Jonas Hofmann,Adam Hložek,3895052,1
+3459,2,88,31,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Nadiem Amiri,3895052,1
+1,1,0,0,Borussia Mönchengladbach,Starting XI,343.0,,,3895060,2
+2,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895060,2
+784,1,21,54,Borussia Mönchengladbach,Tactical Shift,343.0,,,3895060,2
+1280,1,32,56,Borussia Mönchengladbach,Tactical Shift,343.0,,,3895060,2
+1607,1,38,44,Borussia Mönchengladbach,Tactical Shift,343.0,,,3895060,2
+2074,2,45,0,Borussia Mönchengladbach,Tactical Shift,4231.0,,,3895060,2
+3099,2,66,29,Borussia Mönchengladbach,Substitution,,Florian Neuhaus,Rocco Reitz,3895060,2
+3100,2,66,43,Borussia Mönchengladbach,Substitution,,Nathan Ngoumou Minpole,Robin Hack,3895060,2
+3118,2,68,57,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Arthur Augusto de Matos Soares,3895060,2
+3119,2,69,8,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895060,2
+3628,2,78,48,Borussia Mönchengladbach,Substitution,,Tomáš Čvančara,Grant-Leon Ranos,3895060,2
+3629,2,78,54,Borussia Mönchengladbach,Substitution,,Franck Honorat,Yvandro Borges Sanches,3895060,2
+3631,2,79,15,Borussia Mönchengladbach,Tactical Shift,4231.0,,,3895060,2
+3700,2,80,53,Bayer Leverkusen,Substitution,,Odilon Kossonou,Josip Stanišić,3895060,2
+3701,2,80,56,Bayer Leverkusen,Substitution,,Jonas Hofmann,Adam Hložek,3895060,2
+4027,2,87,27,Borussia Mönchengladbach,Substitution,,Ko Itakura,Lukas Ullrich,3895060,2
+4029,2,88,1,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Gustavo Adolfo Puerta Molano,3895060,2
+4030,2,88,1,Borussia Mönchengladbach,Tactical Shift,4231.0,,,3895060,2
+4036,2,88,3,Bayer Leverkusen,Tactical Shift,4231.0,,,3895060,2
+1,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895067,3
+2,1,0,0,Darmstadt 98,Starting XI,352.0,,,3895067,3
+972,1,25,20,Darmstadt 98,Substitution,,Fabian Nürnberger,Emir Karic,3895067,3
+2022,2,45,0,Bayer Leverkusen,Tactical Shift,343.0,,,3895067,3
+2544,2,58,11,Darmstadt 98,Substitution,,Thomas Poppler Isherwood,Filip Stojilković,3895067,3
+2545,2,58,11,Darmstadt 98,Substitution,,Oscar Vilhelmsson,Tim Skarke,3895067,3
+2612,2,59,20,Darmstadt 98,Tactical Shift,442.0,,,3895067,3
+2809,2,65,52,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895067,3
+2874,2,68,19,Darmstadt 98,Substitution,,Christoph Zimmermann,Matej Maglica,3895067,3
+2875,2,68,19,Darmstadt 98,Substitution,,Marvin Mehlem,Tobias Kempe,3895067,3
+2993,2,70,52,Darmstadt 98,Tactical Shift,442.0,,,3895067,3
+2994,2,70,58,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895067,3
+2995,2,71,1,Bayer Leverkusen,Substitution,,Jonathan Tah,Josip Stanišić,3895067,3
+3016,2,72,8,Bayer Leverkusen,Tactical Shift,343.0,,,3895067,3
+3371,2,79,23,Bayer Leverkusen,Substitution,,Florian Wirtz,Noah Mbamba,3895067,3
+3372,2,79,44,Bayer Leverkusen,Substitution,,Granit Xhaka,Adam Hložek,3895067,3
+3483,2,82,0,Bayer Leverkusen,Tactical Shift,343.0,,,3895067,3
+1,1,0,0,Bayern Munich,Starting XI,4231.0,,,3895074,4
+2,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895074,4
+2201,2,45,0,Bayer Leverkusen,Substitution,,Robert Andrich,Exequiel Alejandro Palacios,3895074,4
+2202,2,45,0,Bayer Leverkusen,Tactical Shift,4411.0,,,3895074,4
+2913,2,60,1,Bayern Munich,Substitution,,Thomas Müller,Jamal Musiala,3895074,4
+2914,2,60,14,Bayern Munich,Substitution,,Joshua Kimmich,Noussair Mazraoui,3895074,4
+2918,2,60,46,Bayern Munich,Tactical Shift,4231.0,,,3895074,4
+3252,2,69,19,Bayern Munich,Substitution,,Serge Gnabry,Mathys Tel,3895074,4
+3801,2,81,6,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Amine Adli,3895074,4
+3980,2,84,47,Bayern Munich,Substitution,,Harry Kane,Jean-Eric Maxim Choupo-Moting,3895074,4
+3981,2,84,50,Bayern Munich,Substitution,,Konrad Laimer,Matthijs de Ligt,3895074,4
+4007,2,86,0,Bayern Munich,Tactical Shift,343.0,,,3895074,4
+4123,2,89,19,Bayer Leverkusen,Substitution,,Edmond Fayçal Tapsoba,Adam Hložek,3895074,4
+4124,2,89,22,Bayer Leverkusen,Tactical Shift,3412.0,,,3895074,4
+4238,2,94,51,Bayer Leverkusen,Substitution,,Jonas Hofmann,Piero Martín Hincapié Reyna,3895074,4
+4239,2,95,5,Bayer Leverkusen,Substitution,,Florian Wirtz,Nadiem Amiri,3895074,4
+4240,2,95,12,Bayer Leverkusen,Tactical Shift,442.0,,,3895074,4
+4241,2,95,13,Bayern Munich,Tactical Shift,4231.0,,,3895074,4
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895086,5
+2,1,0,0,FC Heidenheim,Starting XI,4231.0,,,3895086,5
+2979,2,63,3,FC Heidenheim,Substitution,,Nikola Dovedan,Adrian Beck,3895086,5
+3200,2,69,1,FC Heidenheim,Substitution,,Norman Theuerkauf,Florian Pick,3895086,5
+3237,2,70,15,Bayer Leverkusen,Substitution,,Florian Wirtz,Amine Adli,3895086,5
+3238,2,70,18,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895086,5
+3242,2,70,49,Bayer Leverkusen,Tactical Shift,4231.0,,,3895086,5
+3444,2,78,17,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895086,5
+3567,2,80,59,FC Heidenheim,Substitution,,Tim Kleindienst,Marvin Pieringer,3895086,5
+3568,2,81,3,FC Heidenheim,Substitution,,Jan-Niklas Beste,Denis Thomalla,3895086,5
+3569,2,81,9,FC Heidenheim,Substitution,,Eren Sami Dinkçi,Kevin Sessa,3895086,5
+3571,2,81,44,FC Heidenheim,Tactical Shift,4231.0,,,3895086,5
+3617,2,83,53,Bayer Leverkusen,Substitution,,Alejandro Grimaldo García,Piero Martín Hincapié Reyna,3895086,5
+3618,2,84,0,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Adam Hložek,3895086,5
+1,1,0,0,FSV Mainz 05,Starting XI,343.0,,,3895095,6
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895095,6
+2770,2,62,50,Bayer Leverkusen,Substitution,,Florian Wirtz,Amine Adli,3895095,6
+2771,2,62,52,Bayer Leverkusen,Tactical Shift,3421.0,,,3895095,6
+2990,2,68,42,FSV Mainz 05,Substitution,,Jae-Sung Lee,Aymen Barkok,3895095,6
+2991,2,68,48,FSV Mainz 05,Substitution,,Danny Vieira da Costa,Anwar El Ghazi,3895095,6
+2993,2,69,2,FSV Mainz 05,Substitution,,Dominik Kohr,Tom Krauß,3895095,6
+2994,2,69,2,FSV Mainz 05,Tactical Shift,343.0,,,3895095,6
+3269,2,74,50,FSV Mainz 05,Substitution,,Brajan Gruda,Ludovic Ajorque,3895095,6
+3270,2,74,59,FSV Mainz 05,Tactical Shift,352.0,,,3895095,6
+3400,2,78,7,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Adam Hložek,3895095,6
+3401,2,78,38,Bayer Leverkusen,Substitution,,Granit Xhaka,Robert Andrich,3895095,6
+3584,2,83,38,FSV Mainz 05,Substitution,,Karim Onisiwo,Marco Richter,3895095,6
+3585,2,83,40,FSV Mainz 05,Tactical Shift,3421.0,,,3895095,6
+3695,2,85,37,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Josip Stanišić,3895095,6
+3696,2,85,43,Bayer Leverkusen,Substitution,,Jonas Hofmann,Nadiem Amiri,3895095,6
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895107,7
+2,1,0,0,FC Köln,Starting XI,41212.0,,,3895107,7
+2902,2,61,5,FC Köln,Substitution,,Faride Alidou,Max Finkgräfe,3895107,7
+2903,2,61,21,FC Köln,Tactical Shift,4231.0,,,3895107,7
+3271,2,70,34,Bayer Leverkusen,Substitution,,Edmond Fayçal Tapsoba,Piero Martín Hincapié Reyna,3895107,7
+3272,2,70,50,Bayer Leverkusen,Substitution,,Florian Wirtz,Amine Adli,3895107,7
+3404,2,74,22,FC Köln,Substitution,,Denis Huseinbašić,Mathias Flaga Olesen,3895107,7
+3405,2,74,26,FC Köln,Substitution,,Eric Martel,Steffen Tigges,3895107,7
+3410,2,74,53,FC Köln,Tactical Shift,4231.0,,,3895107,7
+3663,2,79,47,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Adam Hložek,3895107,7
+3664,2,79,49,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895107,7
+4006,2,87,35,Bayer Leverkusen,Substitution,,Jonas Hofmann,Gustavo Adolfo Puerta Molano,3895107,7
+4139,2,90,45,FC Köln,Substitution,,Rasmus Carstensen,Luca Jannis Kilian,3895107,7
+4140,2,90,58,FC Köln,Substitution,,Davie Selke,Damion Lamar Downs,3895107,7
+1,1,0,0,Wolfsburg,Starting XI,352.0,,,3895113,8
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895113,8
+2117,2,45,0,Wolfsburg,Substitution,,Tiago Barreiros de Melo Tomás,Amin Sarr,3895113,8
+2731,2,59,30,Bayer Leverkusen,Substitution,,Amine Adli,Florian Wirtz,3895113,8
+3091,2,70,21,Wolfsburg,Substitution,,Mattias Svanberg,Lovro Majer,3895113,8
+3358,2,77,30,Wolfsburg,Substitution,,Yannick Gerhardt,Kevin Paredes,3895113,8
+3359,2,77,34,Wolfsburg,Substitution,,Sebastiaan Bornauw,Jakub Kamiński,3895113,8
+3369,2,78,6,Wolfsburg,Tactical Shift,433.0,,,3895113,8
+3715,2,87,20,Bayer Leverkusen,Substitution,,Jonas Hofmann,Nadiem Amiri,3895113,8
+3716,2,87,35,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895113,8
+3718,2,87,51,Bayer Leverkusen,Substitution,,Josip Stanišić,Odilon Kossonou,3895113,8
+3719,2,87,51,Bayer Leverkusen,Tactical Shift,3421.0,,,3895113,8
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895121,9
+2,1,0,0,Freiburg,Starting XI,4141.0,,,3895121,9
+2825,2,66,16,Freiburg,Substitution,,Philipp Lienhart,Manuel Gulde,3895121,9
+2826,2,66,16,Freiburg,Substitution,,Maximilian Eggestein,Michael Gregoritsch,3895121,9
+2828,2,66,29,Freiburg,Tactical Shift,4141.0,,,3895121,9
+3412,2,80,21,Freiburg,Substitution,,Vincenzo Grifo,Noah Weißhaupt,3895121,9
+3413,2,80,22,Freiburg,Substitution,,Merlin Röhl,Junior Chukwubuike Adamu,3895121,9
+3584,2,84,54,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895121,9
+3585,2,84,55,Bayer Leverkusen,Substitution,,Jonas Hofmann,Amine Adli,3895121,9
+3713,2,90,10,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Patrik Schick,3895121,9
+3714,2,90,10,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895121,9
+3715,2,90,10,Bayer Leverkusen,Substitution,,Alejandro Grimaldo García,Piero Martín Hincapié Reyna,3895121,9
+1,1,0,0,Hoffenheim,Starting XI,352.0,,,3895134,10
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895134,10
+2069,2,45,0,Bayer Leverkusen,Substitution,,Odilon Kossonou,Josip Stanišić,3895134,10
+3247,2,77,28,Hoffenheim,Substitution,,Robert Skov,Ihlas Bebou,3895134,10
+3248,2,77,33,Hoffenheim,Substitution,,Finn Ole Becker,Andrej Kramarić,3895134,10
+3312,2,79,26,Bayer Leverkusen,Substitution,,Jonas Hofmann,Robert Andrich,3895134,10
+3363,2,81,41,Bayer Leverkusen,Tactical Shift,352.0,,,3895134,10
+3593,2,87,35,Hoffenheim,Substitution,,Maximilian Beier,Mërgim Berisha,3895134,10
+3594,2,87,35,Hoffenheim,Substitution,,Kevin Akpoguma,Bambasé Conté,3895134,10
+3595,2,87,35,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Amine Adli,3895134,10
+3621,2,87,52,Hoffenheim,Tactical Shift,352.0,,,3895134,10
+3705,2,90,18,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895134,10
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895139,11
+2,1,0,0,Union Berlin,Starting XI,343.0,,,3895139,11
+1097,1,23,47,Union Berlin,Substitution,,Leonardo Bonucci,Robin Knoche,3895139,11
+2152,2,45,0,Union Berlin,Substitution,,Josip Juranović,Christopher Trimmel,3895139,11
+2451,2,49,24,Union Berlin,Tactical Shift,343.0,,,3895139,11
+3152,2,63,3,Union Berlin,Substitution,,Sheraldo Becker,Brenden Aaronson,3895139,11
+3153,2,63,28,Union Berlin,Tactical Shift,343.0,,,3895139,11
+3780,2,77,25,Union Berlin,Substitution,,David Datro Fofana,Kevin Behrens,3895139,11
+3781,2,77,59,Union Berlin,Substitution,,Jérôme Roussillon,Robin Gosens,3895139,11
+3857,2,79,37,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895139,11
+3858,2,79,43,Bayer Leverkusen,Substitution,,Jonas Hofmann,Amine Adli,3895139,11
+4048,2,85,56,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895139,11
+4049,2,85,58,Bayer Leverkusen,Substitution,,Florian Wirtz,Noah Mbamba,3895139,11
+4050,2,85,59,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Adam Hložek,3895139,11
+4052,2,86,31,Bayer Leverkusen,Tactical Shift,3421.0,,,3895139,11
+1,1,0,0,Werder Bremen,Starting XI,352.0,,,3895153,12
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895153,12
+2327,2,45,0,Bayer Leverkusen,Tactical Shift,3421.0,,,3895153,12
+2839,2,55,41,Werder Bremen,Substitution,,Olivier Deman,Felix Agu,3895153,12
+3545,2,70,59,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Amine Adli,3895153,12
+3546,2,71,8,Werder Bremen,Substitution,,Rafael Santos Borré Amaury,Nick Woltemade,3895153,12
+3547,2,71,9,Werder Bremen,Substitution,,Leonardo Bittencourt,Justin Gideon Njinmah,3895153,12
+3551,2,71,49,Werder Bremen,Tactical Shift,3421.0,,,3895153,12
+3618,2,72,35,Bayer Leverkusen,Tactical Shift,3421.0,,,3895153,12
+3912,2,80,5,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895153,12
+3913,2,80,5,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895153,12
+4003,2,82,25,Werder Bremen,Substitution,,Anthony Jung,Niklas Stark,3895153,12
+4004,2,82,31,Werder Bremen,Substitution,,Romano Schmid,Senne Lynen,3895153,12
+4005,2,82,32,Werder Bremen,Tactical Shift,3421.0,,,3895153,12
+4300,2,88,41,Bayer Leverkusen,Substitution,,Jonas Hofmann,Nadiem Amiri,3895153,12
+4301,2,88,50,Bayer Leverkusen,Substitution,,Granit Xhaka,Gustavo Adolfo Puerta Molano,3895153,12
+4312,2,89,6,Bayer Leverkusen,Tactical Shift,3421.0,,,3895153,12
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895158,13
+2,1,0,0,Borussia Dortmund,Starting XI,4231.0,,,3895158,13
+2734,2,63,27,Bayer Leverkusen,Substitution,,Jonas Hofmann,Amine Adli,3895158,13
+2735,2,63,32,Borussia Dortmund,Substitution,,Nico Schlotterbeck,Antonios Papadopoulos,3895158,13
+2737,2,64,8,Borussia Dortmund,Substitution,,Jamie Jermaine Bynoe-Gittens,Karim-David Adeyemi,3895158,13
+2744,2,64,15,Bayer Leverkusen,Tactical Shift,3421.0,,,3895158,13
+2798,2,65,33,Borussia Dortmund,Tactical Shift,4231.0,,,3895158,13
+3281,2,78,12,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Patrik Schick,3895158,13
+3292,2,78,37,Bayer Leverkusen,Tactical Shift,3421.0,,,3895158,13
+3462,2,83,15,Borussia Dortmund,Substitution,,Marco Reus,Thomas Meunier,3895158,13
+3463,2,83,15,Borussia Dortmund,Tactical Shift,343.0,,,3895158,13
+1,1,0,0,VfB Stuttgart,Starting XI,3421.0,,,3895167,14
+2,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895167,14
+1191,1,26,57,VfB Stuttgart,Tactical Shift,442.0,,,3895167,14
+3031,2,65,12,VfB Stuttgart,Substitution,,Enzo Millot,Silas Katompa Mvumpa,3895167,14
+3032,2,65,19,Bayer Leverkusen,Substitution,,Amine Adli,Jonas Hofmann,3895167,14
+3034,2,65,24,VfB Stuttgart,Tactical Shift,442.0,,,3895167,14
+3323,2,72,41,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Patrik Schick,3895167,14
+3455,2,75,43,VfB Stuttgart,Substitution,,Maximilian Mittelstädt,Leonidas Stergiou,3895167,14
+3457,2,76,25,VfB Stuttgart,Substitution,,Chris Führich,Jamie Leweling,3895167,14
+3458,2,76,27,VfB Stuttgart,Tactical Shift,442.0,,,3895167,14
+3831,2,83,45,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Piero Martín Hincapié Reyna,3895167,14
+3832,2,84,41,VfB Stuttgart,Substitution,,Deniz Undav,Woo-Yeong Jeong,3895167,14
+3833,2,84,52,VfB Stuttgart,Substitution,,Josha Mamadou Karaboue Vagnoman,Anthony Rouault,3895167,14
+3840,2,85,6,Bayer Leverkusen,Tactical Shift,4231.0,,,3895167,14
+4027,2,89,34,VfB Stuttgart,Tactical Shift,442.0,,,3895167,14
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895180,15
+2,1,0,0,Eintracht Frankfurt,Starting XI,343.0,,,3895180,15
+2988,2,63,1,Eintracht Frankfurt,Substitution,,Robin Koch,Hrvoje Smolčić,3895180,15
+2989,2,63,24,Eintracht Frankfurt,Substitution,,Mario Götze,Ellyes Joris Skhiri,3895180,15
+2991,2,63,37,Eintracht Frankfurt,Tactical Shift,343.0,,,3895180,15
+3413,2,71,23,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Patrik Schick,3895180,15
+3414,2,71,57,Eintracht Frankfurt,Substitution,,Eric Junior Dina Ebimbe,Jens Petter Hauge,3895180,15
+3415,2,72,3,Eintracht Frankfurt,Substitution,,Hugo Larsson,Elias Niklas Baum,3895180,15
+3942,2,82,1,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Piero Martín Hincapié Reyna,3895180,15
+3943,2,82,3,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895180,15
+3945,2,82,28,Bayer Leverkusen,Substitution,,Jonas Hofmann,Adam Hložek,3895180,15
+3946,2,82,28,Eintracht Frankfurt,Substitution,,Fares Chaïbi,Jessic Ngankam,3895180,15
+3947,2,82,29,Bayer Leverkusen,Tactical Shift,3421.0,,,3895180,15
+4173,2,86,59,Bayer Leverkusen,Substitution,,Florian Wirtz,Nadiem Amiri,3895180,15
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895182,16
+2,1,0,0,Bochum,Starting XI,433.0,,,3895182,16
+1786,2,45,0,Bochum,Substitution,,Takuma Asano,Danilo Teodoro Soares,3895182,16
+1787,2,45,0,Bochum,Tactical Shift,343.0,,,3895182,16
+1788,2,45,0,Bayer Leverkusen,Tactical Shift,3421.0,,,3895182,16
+2606,2,62,44,Bochum,Substitution,,Gonçalo Mendes Paciencia,Philipp Förster,3895182,16
+2607,2,62,45,Bochum,Substitution,,Christopher Antwi-Adjej,Moritz Broschinski,3895182,16
+2608,2,62,46,Bochum,Tactical Shift,3511.0,,,3895182,16
+2714,2,66,42,Bayer Leverkusen,Substitution,,Patrik Schick,Victor Okoh Boniface,3895182,16
+2715,2,66,48,Bayer Leverkusen,Substitution,,Jonathan Tah,Edmond Fayçal Tapsoba,3895182,16
+2800,2,68,30,Bochum,Substitution,,Erhan Mašović,Noah Loosli,3895182,16
+3008,2,72,32,Bayer Leverkusen,Substitution,,Jonas Hofmann,Adam Hložek,3895182,16
+3009,2,72,34,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Gustavo Adolfo Puerta Molano,3895182,16
+3042,2,73,27,Bayer Leverkusen,Tactical Shift,3421.0,,,3895182,16
+3359,2,79,6,Bayer Leverkusen,Tactical Shift,3421.0,,,3895182,16
+3731,2,86,39,Bochum,Substitution,,Anthony Losilla,Tim Oermann,3895182,16
+3732,2,86,40,Bayer Leverkusen,Substitution,,Florian Wirtz,Nadiem Amiri,3895182,16
+3733,2,86,40,Bochum,Tactical Shift,3511.0,,,3895182,16
+3734,2,87,10,Bayer Leverkusen,Tactical Shift,3421.0,,,3895182,16
+1,1,0,0,Augsburg,Starting XI,41212.0,,,3895194,17
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895194,17
+2652,2,61,15,Bayer Leverkusen,Substitution,,Adam Hložek,Florian Wirtz,3895194,17
+2653,2,61,26,Augsburg,Substitution,,Ruben Vargas,Arne Maier,3895194,17
+3442,2,79,44,Augsburg,Substitution,,Fredrik Jensen,Arne Engels,3895194,17
+3443,2,79,47,Augsburg,Substitution,,Ermedin Demirović,Dion Drena Beljo,3895194,17
+3444,2,79,52,Augsburg,Substitution,,Phillip Tietz,Sven Michel,3895194,17
+3765,2,87,6,Augsburg,Substitution,,Elvis Rexhbeçaj,Robert Gumny,3895194,17
+3766,2,87,9,Augsburg,Tactical Shift,352.0,,,3895194,17
+1,1,0,0,RB Leipzig,Starting XI,4222.0,,,3895202,18
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895202,18
+1394,1,30,39,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895202,18
+3212,2,73,12,RB Leipzig,Substitution,,Benjamin Šeško,Yussuf Yurary Poulsen,3895202,18
+3213,2,74,10,RB Leipzig,Substitution,,Mohamed Simakan,Benjamin Henrichs,3895202,18
+3215,2,74,10,RB Leipzig,Substitution,,Daniel Olmo Carvajal,Christoph Baumgartner,3895202,18
+3216,2,74,10,RB Leipzig,Substitution,,Nicolas Seiwald,Kevin Kampl,3895202,18
+3226,2,74,19,RB Leipzig,Tactical Shift,4222.0,,,3895202,18
+3654,2,83,29,RB Leipzig,Substitution,,Xavi Simons,Eljif Elmas,3895202,18
+3694,2,85,10,RB Leipzig,Tactical Shift,4222.0,,,3895202,18
+3745,2,87,6,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895202,18
+3903,2,91,31,Bayer Leverkusen,Substitution,,Patrik Schick,Adam Hložek,3895202,18
+1,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895210,19
+2,1,0,0,Borussia Mönchengladbach,Starting XI,352.0,,,3895210,19
+3332,2,61,29,Borussia Mönchengladbach,Substitution,,Robin Hack,Rocco Reitz,3895210,19
+3333,2,61,35,Borussia Mönchengladbach,Tactical Shift,352.0,,,3895210,19
+3666,2,66,56,Bayer Leverkusen,Substitution,,Nadiem Amiri,Nathan Tella,3895210,19
+3667,2,67,8,Bayer Leverkusen,Tactical Shift,343.0,,,3895210,19
+3778,2,69,35,Borussia Mönchengladbach,Substitution,,Franck Honorat,Stefan Lainer,3895210,19
+4173,2,78,46,Borussia Mönchengladbach,Substitution,,Florian Neuhaus,Shio Fukuda,3895210,19
+4175,2,78,59,Borussia Mönchengladbach,Substitution,,Kouadio Emmanuel Koné,Christoph Kramer,3895210,19
+4176,2,78,59,Borussia Mönchengladbach,Substitution,,Theoson Jordan Siebatcheu,Nathan Ngoumou Minpole,3895210,19
+4406,2,83,11,Bayer Leverkusen,Substitution,,Jonas Hofmann,Adam Hložek,3895210,19
+1,1,0,0,Darmstadt 98,Starting XI,442.0,,,3895220,20
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895220,20
+2982,2,64,47,Darmstadt 98,Substitution,,Gerrit Holtmann,Sebastian Polter,3895220,20
+2989,2,66,9,Darmstadt 98,Substitution,,Oscar Vilhelmsson,Fabio Torsiello,3895220,20
+2990,2,66,18,Darmstadt 98,Substitution,,Fabian Holland,Marvin Mehlem,3895220,20
+2992,2,66,35,Darmstadt 98,Tactical Shift,442.0,,,3895220,20
+3505,2,75,57,Bayer Leverkusen,Substitution,,Florian Wirtz,Jonas Hofmann,3895220,20
+3506,2,76,30,Bayer Leverkusen,Tactical Shift,3412.0,,,3895220,20
+3602,2,80,23,Darmstadt 98,Substitution,,Matej Maglica,Christoph Klarer,3895220,20
+3603,2,80,26,Darmstadt 98,Substitution,,Bartol Franjić,Andreas Müller,3895220,20
+3604,2,80,28,Darmstadt 98,Tactical Shift,352.0,,,3895220,20
+3993,2,88,6,Bayer Leverkusen,Substitution,,Granit Xhaka,Edmond Fayçal Tapsoba,3895220,20
+3995,2,88,39,Bayer Leverkusen,Tactical Shift,4231.0,,,3895220,20
+4132,2,92,1,Bayer Leverkusen,Substitution,,Adam Hložek,Noah Mbamba,3895220,20
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895232,21
+2,1,0,0,Bayern Munich,Starting XI,3421.0,,,3895232,21
+2835,2,59,7,Bayern Munich,Substitution,,Dayotchanculle Upamecano,Joshua Kimmich,3895232,21
+2836,2,59,13,Bayern Munich,Substitution,,Aleksandar Pavlović,Thomas Müller,3895232,21
+2837,2,59,29,Bayern Munich,Tactical Shift,442.0,,,3895232,21
+3018,2,63,12,Bayern Munich,Tactical Shift,442.0,,,3895232,21
+3037,2,64,26,Bayer Leverkusen,Substitution,,Nathan Tella,Jeremie Frimpong,3895232,21
+3275,2,70,31,Bayern Munich,Substitution,,Leon Goretzka,Mathys Tel,3895232,21
+3276,2,70,37,Bayern Munich,Tactical Shift,442.0,,,3895232,21
+3720,2,80,37,Bayern Munich,Substitution,,Jamal Musiala,Jean-Eric Maxim Choupo-Moting,3895232,21
+3721,2,80,42,Bayern Munich,Substitution,,Sacha Boey,Raphaël Adelino José Guerreiro,3895232,21
+3722,2,80,59,Bayern Munich,Tactical Shift,442.0,,,3895232,21
+3733,2,82,24,Bayer Leverkusen,Substitution,,Amine Adli,Jonas Hofmann,3895232,21
+4024,2,89,19,Bayer Leverkusen,Substitution,,Alejandro Grimaldo García,Gustavo Adolfo Puerta Molano,3895232,21
+4025,2,89,23,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895232,21
+4031,2,90,5,Bayer Leverkusen,Tactical Shift,343.0,,,3895232,21
+1,1,0,0,FC Heidenheim,Starting XI,4141.0,,,3895244,22
+2,1,0,0,Bayer Leverkusen,Starting XI,3412.0,,,3895244,22
+415,1,9,9,Bayer Leverkusen,Tactical Shift,3412.0,,,3895244,22
+1874,2,45,0,FC Heidenheim,Substitution,,Adrian Beck,Nikola Dovedan,3895244,22
+2689,2,62,40,FC Heidenheim,Substitution,,Jan Schöppner,Kevin Sessa,3895244,22
+3189,2,72,53,Bayer Leverkusen,Substitution,,Patrik Schick,Borja Iglesias Quintas,3895244,22
+3249,2,75,4,FC Heidenheim,Substitution,,Jan-Niklas Beste,Florian Pick,3895244,22
+3250,2,75,11,FC Heidenheim,Substitution,,Eren Sami Dinkçi,Marnon Busch,3895244,22
+3256,2,75,31,FC Heidenheim,Tactical Shift,4141.0,,,3895244,22
+3498,2,81,53,FC Heidenheim,Substitution,,Benedikt Gimber,Marvin Pieringer,3895244,22
+3499,2,81,53,FC Heidenheim,Tactical Shift,4141.0,,,3895244,22
+3683,2,87,16,Bayer Leverkusen,Substitution,,Amine Adli,Edmond Fayçal Tapsoba,3895244,22
+3684,2,87,19,Bayer Leverkusen,Substitution,,Florian Wirtz,Jonas Hofmann,3895244,22
+3686,2,88,9,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895244,22
+3687,2,88,9,Bayer Leverkusen,Tactical Shift,4231.0,,,3895244,22
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895250,23
+2,1,0,0,FSV Mainz 05,Starting XI,3421.0,,,3895250,23
+1888,2,45,0,Bayer Leverkusen,Tactical Shift,3421.0,,,3895250,23
+2231,2,55,47,Bayer Leverkusen,Substitution,,Jonas Hofmann,Patrik Schick,3895250,23
+2348,2,58,50,FSV Mainz 05,Substitution,,Silvan Widmer,Josuha Guilavogui,3895250,23
+2349,2,58,54,FSV Mainz 05,Tactical Shift,3421.0,,,3895250,23
+2549,2,63,34,Bayer Leverkusen,Tactical Shift,3421.0,,,3895250,23
+2567,2,63,58,FSV Mainz 05,Substitution,,Brajan Gruda,Jessic Ngankam,3895250,23
+3223,2,82,21,Bayer Leverkusen,Substitution,,Amine Adli,Piero Martín Hincapié Reyna,3895250,23
+3224,2,82,26,FSV Mainz 05,Substitution,,Karim Onisiwo,Tom Krauß,3895250,23
+3225,2,82,28,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895250,23
+3227,2,82,48,FSV Mainz 05,Tactical Shift,3511.0,,,3895250,23
+3237,2,82,50,Bayer Leverkusen,Tactical Shift,3421.0,,,3895250,23
+3607,2,89,12,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895250,23
+1,1,0,0,FC Köln,Starting XI,442.0,,,3895258,24
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895258,24
+619,1,14,51,FC Köln,Tactical Shift,4411.0,,,3895258,24
+1823,2,45,0,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895258,24
+2565,2,64,24,Bayer Leverkusen,Substitution,,Jonas Hofmann,Amine Adli,3895258,24
+2566,2,64,27,FC Köln,Substitution,,Sargis Adamyan,Justin Diehl,3895258,24
+2567,2,64,29,Bayer Leverkusen,Substitution,,Patrik Schick,Borja Iglesias Quintas,3895258,24
+2570,2,64,51,FC Köln,Tactical Shift,4411.0,,,3895258,24
+2624,2,66,4,Bayer Leverkusen,Tactical Shift,442.0,,,3895258,24
+2668,2,68,48,FC Köln,Substitution,,Justin Diehl,Leart Paqarada,3895258,24
+2676,2,69,5,FC Köln,Tactical Shift,4411.0,,,3895258,24
+3106,2,78,9,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Edmond Fayçal Tapsoba,3895258,24
+3279,2,81,35,Bayer Leverkusen,Substitution,,Granit Xhaka,Exequiel Alejandro Palacios,3895258,24
+3280,2,81,57,FC Köln,Substitution,,Faride Alidou,Steffen Tigges,3895258,24
+3281,2,82,0,FC Köln,Substitution,,Linton Maina,Denis Huseinbašić,3895258,24
+3283,2,82,13,FC Köln,Substitution,,Eric Martel,Benno Schmitz,3895258,24
+3291,2,82,19,FC Köln,Tactical Shift,4411.0,,,3895258,24
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895266,25
+2,1,0,0,Wolfsburg,Starting XI,343.0,,,3895266,25
+1351,1,28,9,Wolfsburg,Tactical Shift,4411.0,,,3895266,25
+1471,1,31,34,Wolfsburg,Substitution,,Jonas Older Wind,Sebastiaan Bornauw,3895266,25
+1472,1,32,19,Wolfsburg,Tactical Shift,3511.0,,,3895266,25
+2088,2,45,0,Bayer Leverkusen,Tactical Shift,4231.0,,,3895266,25
+2700,2,58,28,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Amine Adli,3895266,25
+2718,2,58,44,Bayer Leverkusen,Tactical Shift,4231.0,,,3895266,25
+2875,2,61,50,Wolfsburg,Substitution,,Tiago Barreiros de Melo Tomás,Amin Sarr,3895266,25
+2877,2,62,26,Wolfsburg,Substitution,,Lovro Majer,Aster Vranckx,3895266,25
+3553,2,75,21,Bayer Leverkusen,Substitution,,Nathan Tella,Jonas Hofmann,3895266,25
+3554,2,75,31,Bayer Leverkusen,Substitution,,Patrik Schick,Borja Iglesias Quintas,3895266,25
+4004,2,86,54,Wolfsburg,Substitution,,Yannick Gerhardt,Kevin Behrens,3895266,25
+4005,2,87,9,Wolfsburg,Substitution,,Cédric Zesiger,Patrick Wimmer,3895266,25
+4006,2,87,11,Wolfsburg,Tactical Shift,4411.0,,,3895266,25
+4095,2,89,8,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Robert Andrich,3895266,25
+4096,2,89,13,Bayer Leverkusen,Substitution,,Florian Wirtz,Adam Hložek,3895266,25
+1,1,0,0,Freiburg,Starting XI,343.0,,,3895275,26
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895275,26
+2652,2,60,50,Freiburg,Substitution,,Vincenzo Grifo,Florent Muslija,3895275,26
+2653,2,60,53,Freiburg,Substitution,,Matthias Ginter,Philipp Lienhart,3895275,26
+2654,2,60,55,Freiburg,Substitution,,Roland Sallai,Michael Gregoritsch,3895275,26
+3209,2,75,2,Freiburg,Substitution,,Merlin Röhl,Yannik Keitel,3895275,26
+3210,2,75,3,Freiburg,Substitution,,Lucas Höler,Maximilian Philipp,3895275,26
+3211,2,75,32,Bayer Leverkusen,Substitution,,Patrik Schick,Amine Adli,3895275,26
+3476,2,82,21,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895275,26
+3477,2,82,28,Bayer Leverkusen,Substitution,,Adam Hložek,Robert Andrich,3895275,26
+3483,2,82,46,Bayer Leverkusen,Tactical Shift,3511.0,,,3895275,26
+3707,2,88,55,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Edmond Fayçal Tapsoba,3895275,26
+3708,2,89,1,Bayer Leverkusen,Tactical Shift,3511.0,,,3895275,26
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895286,27
+2,1,0,0,Hoffenheim,Starting XI,352.0,,,3895286,27
+2593,2,56,54,Hoffenheim,Substitution,,Andrej Kramarić,Grischa Prömel,3895286,27
+2594,2,56,57,Bayer Leverkusen,Substitution,,Jonas Hofmann,Amine Adli,3895286,27
+2596,2,57,25,Hoffenheim,Tactical Shift,352.0,,,3895286,27
+3136,2,70,58,Hoffenheim,Substitution,,Maximilian Beier,Ihlas Bebou,3895286,27
+3137,2,72,0,Hoffenheim,Substitution,,Umut Tohumcu,Dennis Geiger,3895286,27
+3139,2,72,33,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Borja Iglesias Quintas,3895286,27
+3140,2,72,33,Bayer Leverkusen,Tactical Shift,442.0,,,3895286,27
+3290,2,77,12,Hoffenheim,Substitution,,Wout Weghorst,Marius Bülter,3895286,27
+3589,2,85,53,Bayer Leverkusen,Substitution,,Edmond Fayçal Tapsoba,Josip Stanišić,3895286,27
+3590,2,85,59,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895286,27
+1,1,0,0,Union Berlin,Starting XI,3511.0,,,3895292,28
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895292,28
+1287,1,31,58,Bayer Leverkusen,Substitution,,Adam Hložek,Amine Adli,3895292,28
+1894,2,45,0,Union Berlin,Substitution,,Yorbe Vertessen,Mikkel Kaufmann,3895292,28
+1895,2,45,0,Bayer Leverkusen,Tactical Shift,3421.0,,,3895292,28
+1896,2,45,0,Union Berlin,Tactical Shift,41212.0,,,3895292,28
+2551,2,61,50,Union Berlin,Substitution,,Rani Khedira,Aïssa Bilal Laïdouni,3895292,28
+2552,2,62,8,Union Berlin,Substitution,,Christopher Trimmel,Josip Juranović,3895292,28
+2553,2,62,13,Union Berlin,Substitution,,András Schäfer,Alex Král,3895292,28
+2615,2,65,26,Union Berlin,Tactical Shift,41212.0,,,3895292,28
+2625,2,66,10,Bayer Leverkusen,Substitution,,Borja Iglesias Quintas,Victor Okoh Boniface,3895292,28
+3115,2,77,59,Union Berlin,Substitution,,Brenden Aaronson,Benedict Hollerbach,3895292,28
+3116,2,78,33,Bayer Leverkusen,Substitution,,Nathan Tella,Jeremie Frimpong,3895292,28
+3117,2,78,47,Union Berlin,Tactical Shift,41212.0,,,3895292,28
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895302,29
+2,1,0,0,Werder Bremen,Starting XI,352.0,,,3895302,29
+2346,2,45,0,Bayer Leverkusen,Substitution,,Amine Adli,Florian Wirtz,3895302,29
+3025,2,61,7,Bayer Leverkusen,Substitution,,Nathan Tella,Jeremie Frimpong,3895302,29
+3026,2,61,25,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Patrik Schick,3895302,29
+3286,2,68,25,Werder Bremen,Substitution,,Felix Agu,Olivier Deman,3895302,29
+3287,2,68,27,Werder Bremen,Substitution,,Nick Woltemade,Dawid Kownacki,3895302,29
+3293,2,68,47,Bayer Leverkusen,Tactical Shift,3421.0,,,3895302,29
+3680,2,75,57,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Alejandro Grimaldo García,3895302,29
+3681,2,76,7,Werder Bremen,Substitution,,Leonardo Bittencourt,Isak Hansen-Aarøen,3895302,29
+3683,2,76,46,Werder Bremen,Tactical Shift,352.0,,,3895302,29
+3684,2,76,47,Bayer Leverkusen,Substitution,,Granit Xhaka,Exequiel Alejandro Palacios,3895302,29
+1,1,0,0,Borussia Dortmund,Starting XI,451.0,,,3895309,30
+2,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895309,30
+1009,1,19,23,Borussia Dortmund,Tactical Shift,451.0,,,3895309,30
+1492,1,30,51,Borussia Dortmund,Tactical Shift,451.0,,,3895309,30
+2068,2,45,0,Borussia Dortmund,Substitution,,Ian Maatsen,Marius Wolf,3895309,30
+2069,2,45,0,Borussia Dortmund,Tactical Shift,451.0,,,3895309,30
+3064,2,68,26,Borussia Dortmund,Substitution,,Jadon Sancho,Marco Reus,3895309,30
+3065,2,68,55,Borussia Dortmund,Substitution,,Emre Can,Felix Kalu Nmecha,3895309,30
+3066,2,69,25,Bayer Leverkusen,Substitution,,Nathan Tella,Florian Wirtz,3895309,30
+3548,2,82,17,Borussia Dortmund,Substitution,,Jamie Jermaine Bynoe-Gittens,Julien Duranville,3895309,30
+3549,2,82,32,Borussia Dortmund,Substitution,,Julian Brandt,Salih Özcan,3895309,30
+3550,2,83,14,Bayer Leverkusen,Substitution,,Piero Martín Hincapié Reyna,Victor Okoh Boniface,3895309,30
+3552,2,83,15,Bayer Leverkusen,Substitution,,Jonas Hofmann,Patrik Schick,3895309,30
+3553,2,83,16,Bayer Leverkusen,Tactical Shift,3412.0,,,3895309,30
+3559,2,83,22,Borussia Dortmund,Tactical Shift,4231.0,,,3895309,30
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895320,31
+2,1,0,0,VfB Stuttgart,Starting XI,4222.0,,,3895320,31
+1925,2,45,0,Bayer Leverkusen,Substitution,,Jonathan Tah,Piero Martín Hincapié Reyna,3895320,31
+1929,2,45,3,Bayer Leverkusen,Tactical Shift,3421.0,,,3895320,31
+2933,2,73,3,Bayer Leverkusen,Substitution,,Jonas Hofmann,Florian Wirtz,3895320,31
+2934,2,73,7,Bayer Leverkusen,Substitution,,Patrik Schick,Victor Okoh Boniface,3895320,31
+2936,2,73,58,VfB Stuttgart,Substitution,,Deniz Undav,Woo-Yeong Jeong,3895320,31
+2937,2,73,58,VfB Stuttgart,Substitution,,Enzo Millot,Mahmoud Dahoud,3895320,31
+3188,2,80,25,VfB Stuttgart,Substitution,,Chris Führich,Anthony Rouault,3895320,31
+3189,2,80,28,VfB Stuttgart,Substitution,,Leonidas Stergiou,Silas Katompa Mvumpa,3895320,31
+3190,2,80,38,VfB Stuttgart,Tactical Shift,4231.0,,,3895320,31
+3498,2,88,5,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Nathan Tella,3895320,31
+3499,2,88,9,Bayer Leverkusen,Substitution,,Alejandro Grimaldo García,Josip Stanišić,3895320,31
+3502,2,88,23,Bayer Leverkusen,Tactical Shift,3421.0,,,3895320,31
+3582,2,91,0,VfB Stuttgart,Substitution,,Jamie Leweling,Pascal Stenzel,3895320,31
+3583,2,91,26,VfB Stuttgart,Tactical Shift,343.0,,,3895320,31
+1,1,0,0,Eintracht Frankfurt,Starting XI,4222.0,,,3895333,32
+2,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895333,32
+2312,2,60,39,Bayer Leverkusen,Substitution,,Arthur Augusto de Matos Soares,Piero Martín Hincapié Reyna,3895333,32
+2314,2,60,41,Bayer Leverkusen,Substitution,,Patrik Schick,Victor Okoh Boniface,3895333,32
+2705,2,69,3,Eintracht Frankfurt,Substitution,,Niels Nkounkou,Ansgar Knauff,3895333,32
+2706,2,69,3,Eintracht Frankfurt,Substitution,,Ellyes Joris Skhiri,Hugo Larsson,3895333,32
+2771,2,71,22,Bayer Leverkusen,Substitution,,Granit Xhaka,Jonathan Tah,3895333,32
+2772,2,71,57,Bayer Leverkusen,Substitution,,Nathan Tella,Jeremie Frimpong,3895333,32
+2773,2,72,3,Bayer Leverkusen,Tactical Shift,3421.0,,,3895333,32
+3001,2,79,8,Eintracht Frankfurt,Substitution,,Fares Chaïbi,Jean-Mattéo Bahoya Négoce,3895333,32
+3002,2,79,11,Eintracht Frankfurt,Substitution,,Eric Junior Dina Ebimbe,Aurélio Gabriel Ulineia Buta,3895333,32
+3003,2,79,17,Eintracht Frankfurt,Substitution,,Hugo Ekitike,Ignacio Ferri Julià,3895333,32
+3097,2,82,19,Bayer Leverkusen,Substitution,,Robert Andrich,Gustavo Adolfo Puerta Molano,3895333,32
+3098,2,82,22,Bayer Leverkusen,Tactical Shift,3421.0,,,3895333,32
+1,1,0,0,Bochum,Starting XI,4231.0,,,3895340,33
+2,1,0,0,Bayer Leverkusen,Starting XI,343.0,,,3895340,33
+457,1,15,18,Bochum,Tactical Shift,4411.0,,,3895340,33
+605,1,19,52,Bochum,Substitution,,Takuma Asano,Tim Oermann,3895340,33
+610,1,20,12,Bochum,Tactical Shift,4411.0,,,3895340,33
+771,1,25,26,Bochum,Tactical Shift,3511.0,,,3895340,33
+1601,2,45,0,Bochum,Substitution,,Bernardo Fernandes da Silva Junior,Erhan Mašović,3895340,33
+1602,2,45,0,Bochum,Tactical Shift,3511.0,,,3895340,33
+2201,2,60,11,Bochum,Substitution,,Anthony Losilla,Matúš Bero,3895340,33
+2202,2,60,17,Bochum,Substitution,,Philipp Hofmann,Lukas Daschner,3895340,33
+2245,2,61,17,Bochum,Tactical Shift,3511.0,,,3895340,33
+2286,2,63,11,Bayer Leverkusen,Substitution,,Odilon Kossonou,Jonas Hofmann,3895340,33
+2294,2,63,57,Bayer Leverkusen,Tactical Shift,343.0,,,3895340,33
+2488,2,68,26,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Borja Iglesias Quintas,3895340,33
+2489,2,68,38,Bayer Leverkusen,Substitution,,Patrik Schick,Amine Adli,3895340,33
+2494,2,68,52,Bayer Leverkusen,Tactical Shift,343.0,,,3895340,33
+2834,2,78,44,Bayer Leverkusen,Substitution,,Granit Xhaka,Gustavo Adolfo Puerta Molano,3895340,33
+2835,2,79,7,Bayer Leverkusen,Substitution,,Nathan Tella,Alejandro Grimaldo García,3895340,33
+2836,2,79,9,Bayer Leverkusen,Tactical Shift,343.0,,,3895340,33
+1,1,0,0,Bayer Leverkusen,Starting XI,3421.0,,,3895348,34
+2,1,0,0,Augsburg,Starting XI,41212.0,,,3895348,34
+1462,1,28,46,Bayer Leverkusen,Tactical Shift,3421.0,,,3895348,34
+1984,1,40,14,Augsburg,Substitution,,Tim Breithaupt,Arne Engels,3895348,34
+1985,1,40,30,Augsburg,Tactical Shift,41212.0,,,3895348,34
+2227,2,45,0,Bayer Leverkusen,Tactical Shift,3421.0,,,3895348,34
+2908,2,62,16,Bayer Leverkusen,Substitution,,Amine Adli,Florian Wirtz,3895348,34
+2909,2,62,19,Bayer Leverkusen,Substitution,,Victor Okoh Boniface,Patrik Schick,3895348,34
+3081,2,65,53,Bayer Leverkusen,Tactical Shift,3421.0,,,3895348,34
+3180,2,68,59,Bayer Leverkusen,Substitution,,Exequiel Alejandro Palacios,Granit Xhaka,3895348,34
+3181,2,69,2,Bayer Leverkusen,Substitution,,Alejandro Grimaldo García,Piero Martín Hincapié Reyna,3895348,34
+3322,2,73,33,Augsburg,Substitution,,Phillip Tietz,Sven Michel,3895348,34
+3323,2,73,36,Augsburg,Substitution,,Mert Kömür,Pep Biel Mas Jaume,3895348,34
+3645,2,80,50,Bayer Leverkusen,Tactical Shift,3421.0,,,3895348,34
+3656,2,81,59,Bayer Leverkusen,Substitution,,Jeremie Frimpong,Josip Stanišić,3895348,34
+4002,2,90,13,Augsburg,Substitution,,Ermedin Demirović,Dion Drena Beljo,3895348,34
+4003,2,90,16,Augsburg,Substitution,,Arne Maier,Mahmut Kücüksahin,3895348,34
