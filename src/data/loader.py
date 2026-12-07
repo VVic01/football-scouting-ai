@@ -75,3 +75,46 @@ def compo_match(id):
     print("-" * 40)
     print(f"{nom_ext} : système {tactique_ext}")
     print(titulaires_ext)
+
+def charger_match_processed(
+    df_events: pd.DataFrame, 
+    adversaire: str, 
+    lieu: str = None, 
+    df_tactique: pd.DataFrame = None
+):
+    """
+    Extrait un match spécifique depuis les datasets processed de la saison.
+    
+    Exemples :
+        ev = charger_match_processed(df_events, "dortmund", "domicile")
+        ev, tac = charger_match_processed(df_events, "bayern", "exterieur", df_tactique)
+    """
+    mask_dom = df_events["domicile"].str.contains(adversaire, case=False, na=False)
+    mask_ext = df_events["exterieur"].str.contains(adversaire, case=False, na=False)
+
+    if lieu is None:
+        df_match = df_events[mask_dom | mask_ext].copy()
+    elif lieu.lower().strip() == "domicile":
+        # Leverkusen est à domicile -> l'adversaire est dans 'exterieur'
+        df_match = df_events[mask_ext].copy()
+    elif lieu.lower().strip() in ["exterieur", "extérieur"]:
+        # Leverkusen se déplace -> l'adversaire est dans 'domicile'
+        df_match = df_events[mask_dom].copy()
+    else:
+        raise ValueError("Le paramètre 'lieu' doit être 'domicile', 'exterieur' ou None.")
+
+    if df_match.empty:
+        print(f"Aucun match trouvé pour '{adversaire}' ({lieu}).")
+        return (df_match, pd.DataFrame()) if df_tactique is not None else df_match
+
+    # Petit feedback utile dans la console pour vérifier qu'on a le bon match
+    infos = df_match[["journee", "date_match", "domicile", "exterieur", "match_id"]].iloc[0]
+    print(f"Match chargé : J{infos['journee']} | {infos['domicile']} vs {infos['exterieur']} ({infos['date_match']})")
+
+    # Si tu passes aussi tactique_saison, ça le filtre automatiquement sur le même match_id !
+    if df_tactique is not None:
+        match_ids = df_match["match_id"].unique()
+        df_tac_match = df_tactique[df_tactique["match_id"].isin(match_ids)].copy()
+        return df_match, df_tac_match
+
+    return df_match
